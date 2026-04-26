@@ -1,0 +1,38 @@
+{
+    "folders": [
+        {
+            "name": "C++",
+            "path": "../C++"
+        },
+        {
+            "name": "C++part(1)",
+            "path": "../C++part(1)"
+        },
+        {
+            "name": "STL",
+            "path": "../STL"
+        },
+        {
+            "name": "DSA",
+            "path": "."
+        },
+        {
+            "name": "POINTERS",
+            "path": "../POINTERS"
+        },
+        {
+            "path": "../OperatingS"
+        },
+        {
+            "path": "../OOPS"
+        },
+        {
+            "path": "../ProgrammingC"
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "ostream": "cpp"
+        }
+    }
+}
